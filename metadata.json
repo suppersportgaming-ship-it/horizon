@@ -1,0 +1,6 @@
+{
+  "name": "Horizon",
+  "description": "The Interactive AI Creator Studio to build and launch your own AI applications",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
